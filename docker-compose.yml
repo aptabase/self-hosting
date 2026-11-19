@@ -32,6 +32,8 @@ services:
       - aptabase_db
     ports:
       - 8000:8080
+    volumes:
+      - app-keys:/root/.aspnet/DataProtection-Keys
     environment:
       BASE_URL: http://localhost:8000 # replace with your ip or domain, including port if needed
       # Required. Generate your own with: openssl rand -base64 32
@@ -44,4 +46,6 @@ volumes:
   db-data:
     driver: local
   events-db-data:
+    driver: local
+  app-keys:
     driver: local
