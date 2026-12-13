@@ -48,3 +48,8 @@ There is no default login. Once you are able to access your self-hosted instance
 ## One-Click Deployment
 
 [![Deploy on RepoCloud](https://d16t0pc4846x52.cloudfront.net/deploylobe.svg)](https://repocloud.io/details/?app_id=297)
+[![Deploy on Weeny Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/aptabase)
+
+The Weeny Cloud example starts a private evaluation instance. Its local
+mailbox captures the first sign-in link so you can try the dashboard and a test
+event without setting up an email provider.
